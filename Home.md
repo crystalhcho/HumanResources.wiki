@@ -1,4 +1,4 @@
-Welcome to the HumanResources wiki!
+****Welcome to the Human Resources wiki!****
 
 Holacracy: HR Circle
 
@@ -8,7 +8,7 @@ Anything and everything concerning the operations of the HR Circle of Dev Bootca
 
 We are here to support our partners in their work and life. 
 
-HR Contacts: 
+**HR Contacts**: 
 
 HR Lead Link: karen.benson@kaplan.com
 
