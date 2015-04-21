@@ -16,11 +16,13 @@ Kaplan HR Navigator: sarah.kasten@kaplan.com
 
 Payroll: 877-884-2382 or proll@kaplan.edu
 
-Benefits: 954-512-MYHR
+Benefits: 954-512-MYHR or hrhelpline@kaplan.edu
 
 GHConnect: 877-976-6384
 
 RedCarpet/Background Checks: michael.graham@kaplan.com
+
+
 
 
 
