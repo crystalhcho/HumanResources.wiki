@@ -1,4 +1,4 @@
-Welcome to the HR wiki!
+# Welcome to the HR wiki!
 
 Holacracy: HR Circle
 
