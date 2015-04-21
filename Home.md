@@ -1,8 +1,8 @@
-****Welcome to the Human Resources wiki!****
+# ****Welcome to the Human Resources wiki!
 
 Holacracy: HR Circle
 
-How to Use this Wiki
+**How to Use this Wiki**
 
 Anything and everything concerning the operations of the HR Circle of Dev Bootcamp should be contained or referenced here.
 
