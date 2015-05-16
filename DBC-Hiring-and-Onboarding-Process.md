@@ -107,19 +107,19 @@ _Once you have completed those fields, you can click the "Save and Complete Task
  
 **THINGS TO NOTE**:
  
-1. Teacher Vacation Rule – SF Teachers Only:   
+1. **_Teacher Vacation Rule – SF Teachers Only_**:   
 -42 weeks or less worked = 2 weeks of vacation.           
 -43 or more weeks worked = 3 weeks of vacation.     
 -Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.     
 -For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
 
-1. Credit Cards:  
+1. **_Credit Cards_**:  
 -Requires Financial Lead Link approval.       
 -Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).    
 
-1. Business Cards: Hiring Manager discretion.
+1. **_Business Cards_**: Hiring Manager discretion.
 
-1. Payroll: In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
+1. **_Payroll_**: In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
  
 **INTERNAL TRANSFERS**:
  
