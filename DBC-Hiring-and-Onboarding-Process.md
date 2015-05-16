@@ -131,17 +131,5 @@ Presenting Workplace Harassment for Employees
 1. If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
 1. The new manager should enter a transfer in GHConnect. 
  
-**IMPORTANT CONTACTS**:
- 
-Payroll: 877-884-2382 or proll@kaplan.edu
-
-Benefits: 954-512-MYHR
-
-GHConnect: 877-976-6384
-
-RedCarpet: michael.graham@kaplan.com
-
-Other: michael.graham@kaplan.com
-
 
 _**Please also visit the Manager Center on planet K, which is designed to assist you every step of the way.**_  
