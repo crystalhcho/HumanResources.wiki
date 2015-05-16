@@ -14,7 +14,8 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 **First Day and Beyond**: Welcome, compliance training, orientation, set up email and system access.  
 
 **PRE-OFFER STAGE – FROM INTERVIEW TO BACKGROUND CHECK**:
-These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
+
+**_These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager_**
  
 1. Get approval for role from Jon Stowe.
 1. Work with Sarah Kasten or Karen Benson to confirm correct FLSA status for the role.
@@ -34,33 +35,34 @@ Depending on the role Jon may consult with members of the compensation committee
 1. If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
  
 **OFFER and POST-OFFER STAGE**:
-These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
+
+**_These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager_**
  
-Hiring and Onboarding generates an offer package and sends it to the Hiring Manager and the employee for signature.
+1. Hiring and Onboarding generates an offer package and sends it to the Hiring Manager and the employee for signature.
 The offer package contains:
 (1) Customized offer letter (date, title, e-mail address, manager, rate, weeks worked);
 (2) Customized New York and California wage notice, if applicable (rate of pay, allowances, name, address, and telephone number of employer, etc.);
 (3) Terms and Conditions Agreement; and
 (4) Benefits Documents 
 (5) Relocation Documents if applicable
-Hiring Manager and employee sign documents via Docusign.
-After documents are signed, Hiring and Onboarding sends a copy of the signed offer letter to Michael Graham along with the following information: job code, department, location, accounting code, compensation rate, exemption status, and supervisor information.
-Michael Graham creates a requisition and employee record in BrassRing using the candidate information that was entered into Hireright.   
-Michael Graham sends the new employee a Kaplan Employee Application from BrassRing, which requests, name, address, educational information and our version of the criminal record release form.
-After receipt of the completed Kaplan Employee Application, Michael Graham creates a new hire form in BrassRing, and the employee’s information is pushed into RedCarpet, and a preliminary record is created in PeopleSoft from the information provided.
-The Hiring Manager tells the new hire about onboarding tasks they should expect to receive.
+1. Hiring Manager and employee sign documents via Docusign.
+1. After documents are signed, Hiring and Onboarding sends a copy of the signed offer letter to Michael Graham along with the following information: job code, department, location, accounting code, compensation rate, exemption status, and supervisor information.
+1. Michael Graham creates a requisition and employee record in BrassRing using the candidate information that was entered into Hireright.   
+1. Michael Graham sends the new employee a Kaplan Employee Application from BrassRing, which requests, name, address, educational information and our version of the criminal record release form.
+1. After receipt of the completed Kaplan Employee Application, Michael Graham creates a new hire form in BrassRing, and the employee’s information is pushed into RedCarpet, and a preliminary record is created in PeopleSoft from the information provided.
+1. The Hiring Manager tells the new hire about onboarding tasks they should expect to receive.
 The employee will receive an email from the Hiring Manager’s email address (automatically sent on your behalf by the system) with login credentials for RedCarpet.
-The employee must then complete 4 preliminary tasks:
+1. The employee must then complete 4 preliminary tasks:
 (1) Update and Verify required information,
 (2) Complete New Hire Information Form,
 (3) Complete Direct Deposit form, and
 (4) Sign and complete W-4 form. 
-The Hiring Manager will also get alerts from RedCarpet for tasks that need to be completed.
-After the employee completes his/her preliminary tasks, a permanent employee record is created in PeopleSoft. 
+1. The Hiring Manager will also get alerts from RedCarpet for tasks that need to be completed.
+1. After the employee completes his/her preliminary tasks, a permanent employee record is created in PeopleSoft. 
 The employee must then be approved by: (1) Jon Stowe, and (2) The HRIS team at Kaplan Inc.
-If the transaction is not approved due to some error or anomaly, then it goes back to the Hiring Manager to resubmit.  At this point, the Hiring Manager should contact Michael Graham for next steps. 
-The employee may have other state-specific tasks to complete in RedCarpet beyond the preliminary four. Possibilities include State W-4 and legal notifications required from the state where the employee is living/working.
-Within 3 days of the hire date, Hiring and Onboarding coordinates with the employee to determine the best way to collect and verify I-9 (either through visit to nearest DBC office, nearest Kaplan location with full-time employees, or through a notary public).
+1. If the transaction is not approved due to some error or anomaly, then it goes back to the Hiring Manager to resubmit.  At this point, the Hiring Manager should contact Michael Graham for next steps. 
+1. The employee may have other state-specific tasks to complete in RedCarpet beyond the preliminary four. Possibilities include State W-4 and legal notifications required from the state where the employee is living/working.
+1. Within 3 days of the hire date, Hiring and Onboarding coordinates with the employee to determine the best way to collect and verify I-9 (either through visit to nearest DBC office, nearest Kaplan location with full-time employees, or through a notary public).
 
 **`I-9 Hiring Manager Instructions`**:
  
@@ -70,30 +72,31 @@ In Section 2 on page 8 in the form, you will need to fill in the appropriate fie
  
 Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task.
 
- Hiring and Onboarding initiates hardware/software request, if applicable, by sending the request to IT Support at hardware@devbootcamp.com.
- For onsite employees, Hiring Manager should confirm that their workspace has been secured and is ready for their first day.  For virtual employees, provide guidance on your expectations for reporting each day to work.
-The new hire receives GHConnect credentials usually the day after hire.
-The employee’s planet K account is created within 24 hours.
+1. Hiring and Onboarding initiates hardware/software request, if applicable, by sending the request to IT Support at hardware@devbootcamp.com.
+1. For onsite employees, Hiring Manager should confirm that their workspace has been secured and is ready for their first day.  For virtual employees, provide guidance on your expectations for reporting each day to work.
+1. The new hire receives GHConnect credentials usually the day after hire.
+1. The employee’s planet K account is created within 24 hours.
  
 **START DATE and BEYOND**:
-These Tasks are Primarily Driven by Local Partners and/or Hiring Managers
 
-Hiring Manager sends out an announcement email to introduce the new hire to the staff@. 
-Onboarding Coordinator adds the employee’s contact info to the DBC Contact list.
-Onboarding Coordinator equips employee with a building access security card, if applicable. 
-Onboarding Coordinator assembles and gives employee a DBC swag bag. 
-Hiring Manager gives the employee a tour of the space.
-Hiring Manager helps set up the employee’s computer.
-Hiring Manager asks IT Support to configure the new employee’s e-mail account with an e-mail address of the employee’s choosing, usually [first name]@devbootcamp.com. 
-Hiring Manager asks IT Support to add the employee to the e-mail groups for the employee’s location and sub-circles. 
-Hiring Manager asks the office manager to add the employee to the local calendar.
-Employee sets up a Github account.  Then Hiring Manager asks IT Support to add the employee to the DBC Github organization. 
-Hiring Manager helps set up the employee’s phone system and provides instructions for using voicemail.
-Hiring Manager sends an email to Accounting, gregory@devbootcamp.com, asking for the link to set the employee up with a Concur account.
-Hiring Manager has the employee review key information relevant to their position and location, such as employee wellness resources, typical daily schedule, staff order supply form, professional development spend FAQ.
-Hiring Manager lets employee know that they must make their benefits selection within 31 days of hire. 
-Hiring Manager has the employee review the Employee Handbook.
-Hiring Manager shows employee how to access GH compliance training and monitors completion of the required trainings within 30 days of hire.  Required trainings include:
+**_These Tasks are Primarily Driven by Local Partners and/or Hiring Managers_**
+
+1. Hiring Manager sends out an announcement email to introduce the new hire to the staff@. 
+1. Onboarding Coordinator adds the employee’s contact info to the DBC Contact list.
+1. Onboarding Coordinator equips employee with a building access security card, if applicable. 
+1. Onboarding Coordinator assembles and gives employee a DBC swag bag. 
+1. Hiring Manager gives the employee a tour of the space.
+1. Hiring Manager helps set up the employee’s computer.
+1. Hiring Manager asks IT Support to configure the new employee’s e-mail account with an e-mail address of the employee’s choosing, usually [first name]@devbootcamp.com. 
+1. Hiring Manager asks IT Support to add the employee to the e-mail groups for the employee’s location and sub-circles. 
+1. Hiring Manager asks the office manager to add the employee to the local calendar.
+1. Employee sets up a Github account.  Then Hiring Manager asks IT Support to add the employee to the DBC Github organization. 
+1. Hiring Manager helps set up the employee’s phone system and provides instructions for using voicemail.
+1. Hiring Manager sends an email to Accounting, gregory@devbootcamp.com, asking for the link to set the employee up with a Concur account.
+1. Hiring Manager has the employee review key information relevant to their position and location, such as employee wellness resources, typical daily schedule, staff order supply form, professional development spend FAQ.
+1. Hiring Manager lets employee know that they must make their benefits selection within 31 days of hire. 
+1. Hiring Manager has the employee review the Employee Handbook.
+1. Hiring Manager shows employee how to access GH compliance training and monitors completion of the required trainings within 30 days of hire.  Required trainings include:
 Acceptable Use Policy Training
 Graham Holdings Company Ethics and Code of Business Conduct
 Information Security Training
@@ -103,35 +106,43 @@ Presenting Workplace Harassment for Employees
  
 **THINGS TO NOTE**:
  
-Teacher Vacation Rule – SF Teachers Only:
+* Teacher Vacation Rule – SF Teachers Only:
 42 weeks or less worked = 2 weeks of vacation.
 43 or more weeks worked = 3 weeks of vacation.
 Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.
 For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
-Credit Cards:
+
+* Credit Cards:
 Requires Financial Lead Link approval.
 Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).
-Business Cards:
+
+* Business Cards:
 Hiring Manager discretion.
+
 Payroll:
 In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
  
 **INTERNAL TRANSFERS**:
  
-Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
-The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
-Once the Hiring Manager receives the internal application, he/she needs to verify with the employee’s current manager that he/she has been advised on the employee’s intent to apply and that the employee is in good standing.
-The Hiring Manager also needs to ask for feedback from 2 of the employee’s managers before making an offer. 
-If the position is a move to a management role or a significant step up in responsibility, Sarah Kasten or Karen Benson, and Jon Stowe need to approve the transfer.
-If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
-The new manager should enter a transfer in GHConnect. 
+* Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
+* The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
+* Once the Hiring Manager receives the internal application, he/she needs to verify with the employee’s current manager that he/she has been advised on the employee’s intent to apply and that the employee is in good standing.
+* The Hiring Manager also needs to ask for feedback from 2 of the employee’s managers before making an offer. 
+* If the position is a move to a management role or a significant step up in responsibility, Sarah Kasten or Karen Benson, and Jon Stowe need to approve the transfer.
+* If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
+* The new manager should enter a transfer in GHConnect. 
  
 **IMPORTANT CONTACTS**:
  
 Payroll: 877-884-2382 or proll@kaplan.edu
+
 Benefits: 954-512-MYHR
+
 GHConnect: 877-976-6384
+
 RedCarpet: michael.graham@kaplan.com
+
 Other: michael.graham@kaplan.com
+
 **_ _**
 **_Please also visit the Manager Center on planet K, which is designed to assist you every step of the way._**  
