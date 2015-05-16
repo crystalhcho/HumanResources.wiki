@@ -74,7 +74,7 @@ _**I-9 Hiring Manager Instructions**_:
  
 _On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.)._
  
-I_n Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code)._ 
+_In Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code)._ 
  
 _Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task._    
 
@@ -108,14 +108,14 @@ Presenting Workplace Harassment for Employees
 **THINGS TO NOTE**:
  
 1. Teacher Vacation Rule – SF Teachers Only:   
-42 weeks or less worked = 2 weeks of vacation.         
-43 or more weeks worked = 3 weeks of vacation.     
-Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.     
-For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
+-42 weeks or less worked = 2 weeks of vacation.         
+-43 or more weeks worked = 3 weeks of vacation.     
+-Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.     
+-For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
 
 1. Credit Cards:  
-Requires Financial Lead Link approval.       
-Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).    
+-Requires Financial Lead Link approval.       
+-Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).    
 
 1. Business Cards: Hiring Manager discretion.
 
