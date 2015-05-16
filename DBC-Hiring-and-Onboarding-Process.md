@@ -11,7 +11,7 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 
 **_For Internal Candidates_**: Approval of current manager, interview with 2 of the employee’s current managers, reporting change, work with current manager to determine start date for new role.  
 
-**First Day and Beyond_**: Welcome, compliance training, orientation, set up email and system access.  
+**First Day and Beyond**: Welcome, compliance training, orientation, set up email and system access.  
 
 **Pre-Offer Stage – From Interview to Background Check**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
