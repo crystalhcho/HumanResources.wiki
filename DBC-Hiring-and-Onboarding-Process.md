@@ -59,7 +59,9 @@ The employee will receive an email from the Hiring Manager’s email address (au
 (4) Sign and complete W-4 form.    
 1. The Hiring Manager will also get alerts from RedCarpet for tasks that need to be completed.
 1. After the employee completes his/her preliminary tasks, a permanent employee record is created in PeopleSoft. 
-The employee must then be approved by: (1) Jon Stowe, and (2) The HRIS team at Kaplan Inc.
+The employee must then be approved by:    
+(1) Jon Stowe, and    
+(2) The HRIS team at Kaplan Inc.
 1. If the transaction is not approved due to some error or anomaly, then it goes back to the Hiring Manager to resubmit.  At this point, the Hiring Manager should contact Michael Graham for next steps. 
 1. The employee may have other state-specific tasks to complete in RedCarpet beyond the preliminary four. Possibilities include State W-4 and legal notifications required from the state where the employee is living/working.
 1. Within 3 days of the hire date, Hiring and Onboarding coordinates with the employee to determine the best way to collect and verify I-9 (either through visit to nearest DBC office, nearest Kaplan location with full-time employees, or through a notary public).
@@ -70,11 +72,11 @@ The employee must then be approved by: (1) Jon Stowe, and (2) The HRIS team at K
  
 _**I-9 Hiring Manager Instructions**_: 
  
-On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.).   
+_On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.).   _
  
-In Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code).   
+_In Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code).   _
  
-Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task.   
+_Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task.  _ 
 
 **START DATE and BEYOND**:
 
@@ -106,14 +108,14 @@ Presenting Workplace Harassment for Employees
 **THINGS TO NOTE**:
  
 1. Teacher Vacation Rule – SF Teachers Only:   
-* 42 weeks or less worked = 2 weeks of vacation.   
-* 43 or more weeks worked = 3 weeks of vacation.   
-* Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.   
-* For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
+42 weeks or less worked = 2 weeks of vacation.         
+43 or more weeks worked = 3 weeks of vacation.     
+Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.     
+For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
 
-1. Credit Cards:
-* Requires Financial Lead Link approval.     
-* Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).  
+1. Credit Cards:  
+Requires Financial Lead Link approval.       
+Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).    
 
 1. Business Cards: Hiring Manager discretion.
 
