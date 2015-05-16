@@ -1,5 +1,3 @@
-# **DBC HIRING and ONBOARDING PROCESS**
- 
 
 **Introduction**: 
 
