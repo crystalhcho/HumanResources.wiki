@@ -115,21 +115,19 @@ Presenting Workplace Harassment for Employees
 * Requires Financial Lead Link approval.     
 * Only given to Lead Links, frequent travelers, or those with regular purchasing needs (e.g., local office managers).  
 
-1. Business Cards:
-* Hiring Manager discretion.
+1. Business Cards: Hiring Manager discretion.
 
-1. Payroll:
-* In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
+1. Payroll: In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
  
 **INTERNAL TRANSFERS**:
  
-* Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
-* The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
-* Once the Hiring Manager receives the internal application, he/she needs to verify with the employee’s current manager that he/she has been advised on the employee’s intent to apply and that the employee is in good standing.
-* The Hiring Manager also needs to ask for feedback from 2 of the employee’s managers before making an offer. 
-* If the position is a move to a management role or a significant step up in responsibility, Sarah Kasten or Karen Benson, and Jon Stowe need to approve the transfer.
-* If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
-* The new manager should enter a transfer in GHConnect. 
+1. Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
+1. The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
+1. Once the Hiring Manager receives the internal application, he/she needs to verify with the employee’s current manager that he/she has been advised on the employee’s intent to apply and that the employee is in good standing.
+1. The Hiring Manager also needs to ask for feedback from 2 of the employee’s managers before making an offer. 
+1. If the position is a move to a management role or a significant step up in responsibility, Sarah Kasten or Karen Benson, and Jon Stowe need to approve the transfer.
+1. If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
+1. The new manager should enter a transfer in GHConnect. 
  
 **IMPORTANT CONTACTS**:
  
@@ -144,4 +142,4 @@ RedCarpet: michael.graham@kaplan.com
 Other: michael.graham@kaplan.com
 
 
-**Please also visit the Manager Center on planet K, which is designed to assist you every step of the way._**  
+**Please also visit the Manager Center on planet K, which is designed to assist you every step of the way.**  
