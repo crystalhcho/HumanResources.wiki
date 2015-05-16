@@ -1,9 +1,9 @@
 
-**Introduction**: 
+**INTRODUCTION**: 
 
 Onboarding is an investment in employee retention and productivity. It is extremely important to support new employees with comprehensive onboarding to ensure that they get adjusted to the social and performance aspects of their jobs quickly and smoothly. 
 
-**Summary**: 
+**SUMMARY**: 
 
 **_Pre-Offer Stage for External Candidate_**: Get approval for role from Jon Stowe, ensure correct flsa status has been assigned to the role from Sarah or Karen, interview candidate, background check, get compensation approval from Jon Stowe.
 
@@ -13,7 +13,7 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 
 **First Day and Beyond**: Welcome, compliance training, orientation, set up email and system access.  
 
-**Pre-Offer Stage – From Interview to Background Check**:
+**PRE-OFFER STAGE – From Interview to Background Check**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
 Get approval for role from Jon Stowe.
@@ -33,7 +33,7 @@ As part of his Salary Negotiator role, Jon Stowe approves the Compensation (rang
 Depending on the role Jon may consult with members of the compensation committee. 
 If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
  
-**Offer and Post-Offer Stage**:
+**OFFER and POST-OFFER STAGE**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
 Hiring and Onboarding generates an offer package and sends it to the Hiring Manager and the employee for signature.
@@ -75,7 +75,7 @@ Once you have completed those fields, you can click the "Save and Complete Task"
 The new hire receives GHConnect credentials usually the day after hire.
 The employee’s planet K account is created within 24 hours.
  
-**Start Date and Beyond**:
+**START DATE and BEYOND**:
 These Tasks are Primarily Driven by Local Partners and/or Hiring Managers
 
 Hiring Manager sends out an announcement email to introduce the new hire to the staff@. 
@@ -101,7 +101,7 @@ Information Security Training
 Time and Labor (Payroll) Training
 Presenting Workplace Harassment for Employees
  
-**Things to Note**:
+**THINGS TO NOTE**:
  
 Teacher Vacation Rule – SF Teachers Only:
 42 weeks or less worked = 2 weeks of vacation.
@@ -116,7 +116,7 @@ Hiring Manager discretion.
 Payroll:
 In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
  
-**Internal Transfers**:
+**INTERNAL TRANSFERS**:
  
 Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
 The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
@@ -126,7 +126,7 @@ If the position is a move to a management role or a significant step up in respo
 If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
 The new manager should enter a transfer in GHConnect. 
  
-**Important Contacts and Information**:
+**IMPORTANT CONTACTS**:
  
 Payroll: 877-884-2382 or proll@kaplan.edu
 Benefits: 954-512-MYHR
