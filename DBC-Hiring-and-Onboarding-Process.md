@@ -16,8 +16,8 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 **PRE-OFFER STAGE – FROM INTERVIEW TO BACKGROUND CHECK**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
-Get approval for role from Jon Stowe.
-Work with Sarah Kasten or Karen Benson to confirm correct FLSA status for the role.
+1. Get approval for role from Jon Stowe.
+1. Work with Sarah Kasten or Karen Benson to confirm correct FLSA status for the role.
 Hiring Manager interviews applicant.
 As soon as the Hiring Manager thinks there is a high probability that the applicant will be hired, ask person energizing the Hiring and Onboarding role to request background check. 
 Background check requires the applicant’s email address, start date, hiring manager, and title/position.
