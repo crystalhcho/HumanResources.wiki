@@ -1,16 +1,18 @@
-**DBC HIRING and ONBOARDING PROCESS**
+# **DBC HIRING and ONBOARDING PROCESS**
  
 
-Introduction: Onboarding is an investment in employee retention and productivity. It is extremely important to support new employees with comprehensive onboarding to ensure that they get adjusted to the social and performance aspects of their jobs quickly and smoothly. 
+**Introduction**: 
 
-Summary: 
+Onboarding is an investment in employee retention and productivity. It is extremely important to support new employees with comprehensive onboarding to ensure that they get adjusted to the social and performance aspects of their jobs quickly and smoothly. 
+
+**Summary**: 
 
 Pre-Offer Stage for External Candidate: Get approval for role from Jon Stowe, ensure correct flsa status has been assigned to the role from Sarah or Karen, interview candidate, background check, get compensation approval from Jon Stowe.
 Offer and Post-Offer Stage for External Candidate: Offer package signed by employee and hiring manager, confirm start date, perform RedCarpet tasks, order equipment, I-9 verification.
 For Internal Candidates: Approval of current manager, interview with 2 of the employee’s current managers, reporting change, work with current manager to determine start date for new role.  
  First Day and Beyond: Welcome, compliance training, orientation, set up email and system access.  
 
-Pre-Offer Stage – From Interview to Background Check:
+**Pre-Offer Stage – From Interview to Background Check**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
 Get approval for role from Jon Stowe.
@@ -30,7 +32,7 @@ As part of his Salary Negotiator role, Jon Stowe approves the Compensation (rang
 Depending on the role Jon may consult with members of the compensation committee. 
 If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
  
-Offer and Post-Offer Stage:
+**Offer and Post-Offer Stage**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
 Hiring and Onboarding generates an offer package and sends it to the Hiring Manager and the employee for signature.
@@ -59,7 +61,7 @@ If the transaction is not approved due to some error or anomaly, then it goes ba
 The employee may have other state-specific tasks to complete in RedCarpet beyond the preliminary four. Possibilities include State W-4 and legal notifications required from the state where the employee is living/working.
 Within 3 days of the hire date, Hiring and Onboarding coordinates with the employee to determine the best way to collect and verify I-9 (either through visit to nearest DBC office, nearest Kaplan location with full-time employees, or through a notary public).
 
-I-9 Hiring Manager Instructions:
+**`I-9 Hiring Manager Instructions`**:
  
 On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.).
  
@@ -72,7 +74,7 @@ Once you have completed those fields, you can click the "Save and Complete Task"
 The new hire receives GHConnect credentials usually the day after hire.
 The employee’s planet K account is created within 24 hours.
  
-Start Date and Beyond:
+**Start Date and Beyond**:
 These Tasks are Primarily Driven by Local Partners and/or Hiring Managers
 
 Hiring Manager sends out an announcement email to introduce the new hire to the staff@. 
@@ -98,7 +100,7 @@ Information Security Training
 Time and Labor (Payroll) Training
 Presenting Workplace Harassment for Employees
  
-Things to Note:
+**Things to Note**:
  
 Teacher Vacation Rule – SF Teachers Only:
 42 weeks or less worked = 2 weeks of vacation.
@@ -113,7 +115,7 @@ Hiring Manager discretion.
 Payroll:
 In most cases, the employee will have access to his/her timesheet the day after their start date.  However, if the employee is added to the system on a day when payroll is running (every other Monday and Tuesday) and the transaction was not processed prior to the start date, the employee will not have access to his/her timesheet until Thursday. 
  
-Internal Transfers:
+**Internal Transfers**:
  
 Prior to submitting an application for an internal position, the applicant needs to consult with his/her current manager.
 The employee’s current manager needs to assess whether the employee is in good standing and whether he/she will be permitted to apply. 
@@ -123,12 +125,12 @@ If the position is a move to a management role or a significant step up in respo
 If the offer is made and accepted, the employee’s old manager enters a reporting change to the new manager in GHConnect >  Manager Center.  
 The new manager should enter a transfer in GHConnect. 
  
-Important Contacts and Information:
+**Important Contacts and Information**:
  
 Payroll: 877-884-2382 or proll@kaplan.edu
 Benefits: 954-512-MYHR
 GHConnect: 877-976-6384
 RedCarpet: michael.graham@kaplan.com
 Other: michael.graham@kaplan.com
- 
-Please also visit the Manager Center on planet K, which is designed to assist you every step of the way.  
+**_ _**
+**_Please also visit the Manager Center on planet K, which is designed to assist you every step of the way._**  
