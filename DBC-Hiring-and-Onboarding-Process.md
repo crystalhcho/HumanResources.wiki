@@ -72,11 +72,11 @@ The employee must then be approved by:
  
 _**I-9 Hiring Manager Instructions**_: 
  
-On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.).
+_On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.)._
  
-In Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code). 
+I_n Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code)._ 
  
-Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task.    
+_Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task._    
 
 **START DATE and BEYOND**:
 
