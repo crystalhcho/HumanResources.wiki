@@ -14,6 +14,8 @@ HR Lead Link: karen.benson@kaplan.com
 
 Kaplan HR Navigator: sarah.kasten@kaplan.com
 
+HR Policy Coordinator: crystal.cho@kaplan.com
+
 Payroll: 877-884-2382 or proll@kaplan.edu
 
 Benefits: 954-512-MYHR or hrhelpline@kaplan.edu
