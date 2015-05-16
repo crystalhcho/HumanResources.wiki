@@ -19,19 +19,19 @@ These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Man
 1. Get approval for role from Jon Stowe.
 1. Work with Sarah Kasten or Karen Benson to confirm correct FLSA status for the role.
 Hiring Manager interviews applicant.
-As soon as the Hiring Manager thinks there is a high probability that the applicant will be hired, ask person energizing the Hiring and Onboarding role to request background check. 
-Background check requires the applicant’s email address, start date, hiring manager, and title/position.
-Hiring and Onboarding adds applicant to background check document and emails Michael Graham to request that a background check be sent to the applicant from HireRight.
-The applicant then gets an email with a link and provides personal information and consent to run the background check. 
-Hiring Manager should get notification on the status of the background check.  In addition, Michael Graham maintains a Google doc that is updated every other day with completion percentages.  If you are not getting notifications and do not have access to the Google doc, please contact Michael Graham.  
-Hireright will perform a SSN validation, a criminal background check through county courthouses, and search the National Sex Offender database.  
-The background check can take anywhere from 2-10 working days depending on how long it takes the applicant’s county courthouse to return results.
-Once the background check is complete, Michael Graham and the Hiring Manager get an email stating that the applicant’s background check either meets company standards or that it is pending due to something found in the report.  
-If the background check is pending, the results will be sent to Kaplan HR to do further investigation and make a determination on how to proceed.  
-If the applicant’s background check meets company standards, Michael Graham communicates this to Hiring and Onboarding and includes the background check number. 
-As part of his Salary Negotiator role, Jon Stowe approves the Compensation (range) for the applicant.
+1. As soon as the Hiring Manager thinks there is a high probability that the applicant will be hired, ask person energizing the Hiring and Onboarding role to request background check. 
+1. Background check requires the applicant’s email address, start date, hiring manager, and title/position.
+1. Hiring and Onboarding adds applicant to background check document and emails Michael Graham to request that a background check be sent to the applicant from HireRight.
+1. The applicant then gets an email with a link and provides personal information and consent to run the background check. 
+1. Hiring Manager should get notification on the status of the background check.  In addition, Michael Graham maintains a Google doc that is updated every other day with completion percentages.  If you are not getting notifications and do not have access to the Google doc, please contact Michael Graham.  
+1. Hireright will perform a SSN validation, a criminal background check through county courthouses, and search the National Sex Offender database.  
+1. The background check can take anywhere from 2-10 working days depending on how long it takes the applicant’s county courthouse to return results.
+1. Once the background check is complete, Michael Graham and the Hiring Manager get an email stating that the applicant’s background check either meets company standards or that it is pending due to something found in the report.  
+1. If the background check is pending, the results will be sent to Kaplan HR to do further investigation and make a determination on how to proceed.  
+1. If the applicant’s background check meets company standards, Michael Graham communicates this to Hiring and Onboarding and includes the background check number. 
+1. As part of his Salary Negotiator role, Jon Stowe approves the Compensation (range) for the applicant.
 Depending on the role Jon may consult with members of the compensation committee. 
-If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
+1. If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
  
 **OFFER and POST-OFFER STAGE**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
