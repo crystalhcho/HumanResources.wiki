@@ -13,7 +13,7 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 
 **First Day and Beyond**: Welcome, compliance training, orientation, set up email and system access.  
 
-**PRE-OFFER STAGE – From Interview to Background Check**:
+**PRE-OFFER STAGE – FROM INTERVIEW TO BACKGROUND CHECK**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
  
 Get approval for role from Jon Stowe.
