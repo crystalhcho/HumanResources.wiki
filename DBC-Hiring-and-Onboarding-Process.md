@@ -1,4 +1,4 @@
-DBC HIRING and ONBOARDING PROCESS
+**DBC HIRING and ONBOARDING PROCESS**
  
 
 Introduction: Onboarding is an investment in employee retention and productivity. It is extremely important to support new employees with comprehensive onboarding to ensure that they get adjusted to the social and performance aspects of their jobs quickly and smoothly. 
