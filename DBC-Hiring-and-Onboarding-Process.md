@@ -98,17 +98,17 @@ _Once you have completed those fields, you can click the "Save and Complete Task
 1. Hiring Manager lets employee know that they must make their benefits selection within 31 days of hire. 
 1. Hiring Manager has the employee review the Employee Handbook.
 1. Hiring Manager shows employee how to access GH compliance training and monitors completion of the required trainings within 30 days of hire.  Required trainings include:   
-Acceptable Use Policy Training   
-Graham Holdings Company Ethics and Code of Business Conduct   
-Information Security Training   
- KTA Sensitive Data Protocol   
-Time and Labor (Payroll) Training   
-Presenting Workplace Harassment for Employees   
+-Acceptable Use Policy Training   
+-Graham Holdings Company Ethics and Code of Business Conduct   
+-Information Security Training   
+-KTA Sensitive Data Protocol   
+-Time and Labor (Payroll) Training   
+-Presenting Workplace Harassment for Employees   
  
 **THINGS TO NOTE**:
  
 1. Teacher Vacation Rule – SF Teachers Only:   
--42 weeks or less worked = 2 weeks of vacation.         
+-42 weeks or less worked = 2 weeks of vacation.           
 -43 or more weeks worked = 3 weeks of vacation.     
 -Pre-offer: Hiring Managers needs to be aware of vacation policy and communicate the policy to applicants.     
 -For teachers working 42 weeks or less outside of SF, coordinate with Karen Benson and Sarah Kasten from the HR Circle to make sure that the proper vacation amounts are awarded and the appropriate adjustments are made in the system. 
