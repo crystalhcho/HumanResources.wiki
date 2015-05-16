@@ -5,10 +5,13 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 
 **Summary**: 
 
-Pre-Offer Stage for External Candidate: Get approval for role from Jon Stowe, ensure correct flsa status has been assigned to the role from Sarah or Karen, interview candidate, background check, get compensation approval from Jon Stowe.
-Offer and Post-Offer Stage for External Candidate: Offer package signed by employee and hiring manager, confirm start date, perform RedCarpet tasks, order equipment, I-9 verification.
-For Internal Candidates: Approval of current manager, interview with 2 of the employee’s current managers, reporting change, work with current manager to determine start date for new role.  
- First Day and Beyond: Welcome, compliance training, orientation, set up email and system access.  
+**_Pre-Offer Stage for External Candidate_**: Get approval for role from Jon Stowe, ensure correct flsa status has been assigned to the role from Sarah or Karen, interview candidate, background check, get compensation approval from Jon Stowe.
+
+**_Offer and Post-Offer Stage for External Candidate_**: Offer package signed by employee and hiring manager, confirm start date, perform RedCarpet tasks, order equipment, I-9 verification.
+
+**_For Internal Candidates_**: Approval of current manager, interview with 2 of the employee’s current managers, reporting change, work with current manager to determine start date for new role.  
+
+**_ First Day and Beyond_**: Welcome, compliance training, orientation, set up email and system access.  
 
 **Pre-Offer Stage – From Interview to Background Check**:
 These Tasks are Primarily Driven by Partners in the HR Circle and the Hiring Manager
