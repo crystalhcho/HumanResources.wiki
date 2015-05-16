@@ -19,19 +19,19 @@ Onboarding is an investment in employee retention and productivity. It is extrem
  
 1. Get approval for role from Jon Stowe.
 1. Work with Sarah Kasten or Karen Benson to confirm correct FLSA status for the role.
-Hiring Manager interviews applicant.
+1. Hiring Manager interviews applicant.
 1. As soon as the Hiring Manager thinks there is a high probability that the applicant will be hired, ask person energizing the Hiring and Onboarding role to request background check. 
 1. Background check requires the applicant’s email address, start date, hiring manager, and title/position.
 1. Hiring and Onboarding adds applicant to background check document and emails Michael Graham to request that a background check be sent to the applicant from HireRight.
 1. The applicant then gets an email with a link and provides personal information and consent to run the background check. 
 1. Hiring Manager should get notification on the status of the background check.  In addition, Michael Graham maintains a Google doc that is updated every other day with completion percentages.  If you are not getting notifications and do not have access to the Google doc, please contact Michael Graham.  
-1. Hireright will perform a SSN validation, a criminal background check through county courthouses, and search the National Sex Offender database.  
+1. Hireright will perform a SSN validation, a criminal background check through county courthouses, and a search the National Sex Offender database.  
 1. The background check can take anywhere from 2-10 working days depending on how long it takes the applicant’s county courthouse to return results.
 1. Once the background check is complete, Michael Graham and the Hiring Manager get an email stating that the applicant’s background check either meets company standards or that it is pending due to something found in the report.  
 1. If the background check is pending, the results will be sent to Kaplan HR to do further investigation and make a determination on how to proceed.  
 1. If the applicant’s background check meets company standards, Michael Graham communicates this to Hiring and Onboarding and includes the background check number. 
-1. As part of his Salary Negotiator role, Jon Stowe approves the Compensation (range) for the applicant.
-Depending on the role Jon may consult with members of the compensation committee. 
+1. As part of his Salary Negotiator role, Jon Stowe approves the compensation (range) for the applicant.
+Depending on the role, Jon may consult with members of the compensation committee. 
 1. If the applicant’s background check meets company standards and a green light is given to hire, the Hiring Manager communicates the offer, the proposed compensation, and sets a start date.    
  
 **OFFER and POST-OFFER STAGE**:
@@ -49,17 +49,18 @@ The offer package contains:
 1. After documents are signed, Hiring and Onboarding sends a copy of the signed offer letter to Michael Graham along with the following information: job code, department, location, accounting code, compensation rate, exemption status, and supervisor information.
 1. Michael Graham creates a requisition and employee record in BrassRing using the candidate information that was entered into Hireright.   
 1. Michael Graham sends the new employee a Kaplan Employee Application from BrassRing, which requests, name, address, educational information and our version of the criminal record release form.
-1. After receipt of the completed Kaplan Employee Application, Michael Graham creates a new hire form in BrassRing, and the employee’s information is pushed into RedCarpet, and a preliminary record is created in PeopleSoft from the information provided.
-1. The Hiring Manager tells the new hire about onboarding tasks they should expect to receive.
-The employee will receive an email from the Hiring Manager’s email address (automatically sent on your behalf by the system) with login credentials for RedCarpet.    
+1. After receipt of the completed Kaplan Employee Application, Michael Graham creates a New Hire Form in BrassRing.  
+1. The employee’s information is pushed into RedCarpet and a preliminary record is created in PeopleSoft from the information provided.
+1. The Hiring Manager tells the new hire about onboarding tasks they should expect to receive.  
+1. The employee will receive an email from the Hiring Manager’s email address (automatically sent on your behalf by the system) with login credentials for RedCarpet.    
 1. The employee must then complete 4 preliminary tasks:   
-(1) Update and Verify required information,   
+(1) Update and verify required information,   
 (2) Complete New Hire Information Form,   
 (3) Complete Direct Deposit form, and   
 (4) Sign and complete W-4 form.    
 1. The Hiring Manager will also get alerts from RedCarpet for tasks that need to be completed.
-1. After the employee completes his/her preliminary tasks, a permanent employee record is created in PeopleSoft. 
-The employee must then be approved by:    
+1. After the employee completes his/her preliminary tasks, a permanent employee record is created in PeopleSoft.   
+1. The employee must then be approved by:    
 (1) Jon Stowe, and    
 (2) The HRIS team at Kaplan Inc.
 1. If the transaction is not approved due to some error or anomaly, then it goes back to the Hiring Manager to resubmit.  At this point, the Hiring Manager should contact Michael Graham for next steps. 
@@ -70,13 +71,13 @@ The employee must then be approved by:
 1. The new hire receives GHConnect credentials usually the day after hire.
 1. The employee’s planet K account is created within 24 hours.
  
-_**I-9 Hiring Manager Instructions**_: 
+_**Hiring Manager Instructions for I-9 Verification**_: 
  
-_On page 9 of the form is a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.)._
+_Page 9 of the form includes a list of documents allowed. The employee needs to provide either one from List A (usually a passport) OR one each from List B (confirms the employee is who they say they are) and List C (confirms the employee is eligible to work in the U.S.)._
  
 _In Section 2 on page 8 in the form, you will need to fill in the appropriate fields. Once you have done so, fill out the Certification section with the employee's first day of employment and provide your own information in the other Certification fields (Signature of Employer thru Zip Code)._ 
  
-_Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the associate task._    
+_Once you have completed those fields, you can click the "Save and Complete Task" button. The system will retain the complete form and close out the task._    
 
 **START DATE and BEYOND**:
 
@@ -103,7 +104,8 @@ _Once you have completed those fields, you can click the "Save and Complete Task
 -Information Security Training   
 -KTA Sensitive Data Protocol   
 -Time and Labor (Payroll) Training   
--Presenting Workplace Harassment for Employees   
+-Presenting Workplace Harassment for Employees     
+         **_Note that until Workday is rolled out, compliance training is not accessible_**
  
 **THINGS TO NOTE**:
  
