@@ -24,7 +24,7 @@ Onboarding is an investment in employee retention and productivity. It is extrem
 1. Background check requires the applicant’s email address, start date, hiring manager, and title/position.
 1. Hiring and Onboarding adds applicant to background check document and emails Michael Graham to request that a background check be sent to the applicant from HireRight.
 1. The applicant then gets an email with a link and provides personal information and consent to run the background check. 
-1. Hiring Manager should get notification on the status of the background check.  
+1. Hiring Manager should get notification on the status of the background check.  If you are not getting notification, please contact Michael Graham.   
 1. Hireright will perform a SSN validation, a criminal background check through county courthouses, and a search the National Sex Offender database.  
 1. The background check can take anywhere from 2-10 working days depending on how long it takes the applicant’s county courthouse to return results.
 1. Once the background check is complete, Michael Graham and the Hiring Manager get an email stating that the applicant’s background check either meets company standards or that it is pending due to something found in the report.  
