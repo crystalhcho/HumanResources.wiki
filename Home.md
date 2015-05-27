@@ -10,11 +10,11 @@ We are here to support our partners in their work and life.
 
 **HR Contacts**: 
 
-HR Lead Link: karen.benson@kaplan.com
+HR Lead Link: Karen Benson, karen.benson@kaplan.com
 
-Kaplan HR Navigator: sarah.kasten@kaplan.com
+Kaplan HR Navigator: Sarah Kasten, sarah.kasten@kaplan.com
 
-HR Policy Coordinator: crystal.cho@kaplan.com
+HR Policy Coordinator: Crystal Cho, crystal.cho@kaplan.com
 
 Payroll: 877-884-2382 or proll@kaplan.edu
 
@@ -22,7 +22,9 @@ Benefits: 954-512-MYHR or hrhelpline@kaplan.edu
 
 GHConnect: 877-976-6384
 
-RedCarpet/Background Checks: michael.graham@kaplan.com
+Offboarding: Eric Nathanson, eric.nathanson@kaplan.com
+
+RedCarpet/Background Checks: Michael Graham, michael.graham@kaplan.com
 
 
 
